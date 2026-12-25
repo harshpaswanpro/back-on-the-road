@@ -4,7 +4,12 @@ A delivery rider rents an electric scooter. It stops in the middle of a shift. H
 
 **[Open the hub](https://harshpaswanpro.github.io/back-on-the-road/)**
 
-![A repair hub beside a road. Red scooters have stopped and riders wait under a shade.](assets/hub.png)
+![A scooter repair garage on a sunny morning](assets/hub.jpg)
+
+**Run the hub for one morning.** Ten riders come through the gate with a broken scooter, and you have two spares. Give one, or ask the rider to wait. At the end the page tries all 1,024 ways and shows the best one. Then compare four ways to run a hub for 1,000 riders.
+
+![A rider arrives and you decide who gets a spare](assets/play.jpg)
+![The yard under each way of working](assets/compare.jpg)
 
 ## Why I made it
 
@@ -39,6 +44,7 @@ Average of eight simulated runs, with 3 technicians and 10 spare scooters:
 - `src/hub/model.py` simulates 60 days, scooter by scooter. Faults become likelier as parts wear. A stopped scooter takes 40 minutes to 2 hours to reach the hub, which is closed at night. One fault in eight waits two days for a part.
 - The score is a logistic regression on two noisy signals from each scooter. It learned from a separate run which scooters stop with a fault in the next four days.
 - Every rule meets the same luck: the same scooter on the same day draws the same random numbers.
+- `web/morning.js` is the small game: 10 riders, 2 lifts, 2 spares.
 - `web/` runs the same model in the browser. A test checks that it matches Python.
 
 ```
