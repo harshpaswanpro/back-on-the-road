@@ -59,3 +59,5 @@ npm install && npm run build
 Every scooter, fault, signal and time is made up (`config.yml`). I had no company data, so the numbers compare ways to run a hub and do not forecast savings. The model leaves out the cost of buying spares, damage checks at handover, and riders who live far from the hub. A real trial would start at one hub, with a few spares, and count how long riders are off the road.
 
 A practice project by Harsh Paswan. Not connected to any company.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
