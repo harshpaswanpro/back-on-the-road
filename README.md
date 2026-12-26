@@ -1,5 +1,7 @@
 # Back on the road
 
+> **How do you keep delivery scooters running?** Ten spare scooters for 1,000 riders cut the lost hours by 60%.
+
 A delivery rider rents an electric scooter. It stops in the middle of a shift. How long until the rider can earn again? This project runs a repair hub for 1,000 riders in 3D and compares four ways to run it.
 
 **[Open the hub](https://harshpaswanpro.github.io/back-on-the-road/)**
